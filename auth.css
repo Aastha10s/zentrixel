@@ -1,0 +1,103 @@
+/* Full-page centered layout */
+.auth-page {
+    min-height: 100vh;
+    width: 100%;
+    background: #f5f7ff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Card */
+.auth-card {
+    width: 420px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.auth-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+/* Two-column layout for first + last name */
+.name-row {
+    display: flex;
+    gap: 12px;
+}
+
+.name-field {
+    flex: 1;
+}
+
+/* Inputs styling */
+.auth-card input,
+.auth-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+/* Button */
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #006ae6;
+}
+
+/* Footer */
+.auth-footer {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.auth-footer a {
+    color: #007bff;
+}
+.auth-extra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.remember {
+  font-size: 14px;
+  color: #555;
+}
+
+.forgot-password {
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}

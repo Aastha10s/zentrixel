@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fresh-page {
+  min-height: 100vh;
+  background: #f2f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fresh-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.fresh-card h2 {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.fresh-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 22px;
+}
+
+.fresh-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.fresh-field label {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.fresh-field input,
+.fresh-field select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+}
+
+.fresh-field input:focus,
+.fresh-field select:focus {
+  outline: none;
+  border-color: #0a66ff;
+}
+
+.fresh-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: #0a66ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.fresh-btn:hover {
+  background: #004fd8;
+}
